@@ -1,4 +1,4 @@
-# Password-Manager
+# Fieldnote Password-Manager
 
 A locally stored, encrypted password manager using python.
 
