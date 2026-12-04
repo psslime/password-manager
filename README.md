@@ -23,7 +23,7 @@ tkinter included with most standard windows python installations
 # Installation
 
 1. Open the project’s GitHub repository
-2. Select Code → Download ZIP
+2. Select code then download ZIP
 3. Extract the ZIP file
 4. Open the extracted project folder in vs code
 5. Open the vs code terminal and install the required library:
