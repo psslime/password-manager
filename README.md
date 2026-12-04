@@ -15,9 +15,9 @@ Fieldnote password manager helps users manage website login details in one place
 
 # Dependencies
 
-Windows 10 or windows 11
-python 3
-The `cryptography` Python library
+Windows 10 or windows 11,
+python 3,
+The cryptography Python library,
 tkinter included with most standard windows python installations
 
 # Installation
